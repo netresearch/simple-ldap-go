@@ -6,7 +6,7 @@ import (
 	"log"
 	"time"
 
-	ldap "github.com/netresearch/simple-ldap-go"
+	ldap "github.com/lufox-digital/simple-ldap-go"
 )
 
 func main() {

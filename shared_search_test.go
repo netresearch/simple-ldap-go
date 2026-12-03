@@ -10,7 +10,7 @@ import (
 	"time"
 
 	"github.com/go-ldap/ldap/v3"
-	"github.com/netresearch/simple-ldap-go/testutil"
+	"github.com/lufox-digital/simple-ldap-go/testutil"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 )

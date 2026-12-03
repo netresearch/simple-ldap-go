@@ -1,4 +1,4 @@
-module github.com/netresearch/simple-ldap-go
+module github.com/lufox-digital/simple-ldap-go
 
 go 1.26.0
 
