@@ -662,12 +662,12 @@ one file and then the checksums establishes the whole set. Finding a single
 signature next to several artifacts is the expected shape, not a gap.
 
 ```bash
-gh release download v1.14.0 --repo netresearch/simple-ldap-go
+gh release download v1.14.0 --repo lufox-digital/simple-ldap-go
 
 # Build provenance for the checksum file.
 gh attestation verify checksums.txt \
-  --owner netresearch \
-  --signer-workflow netresearch/.github/.github/workflows/golib-create-release.yml
+  --owner lufox-digital \
+  --signer-workflow lufox-digital/.github/.github/workflows/golib-create-release.yml
 
 # It vouches for the SBOMs.
 sha256sum -c checksums.txt
@@ -683,7 +683,7 @@ it have build provenance but no cosign bundle.
 ```bash
 cosign verify-blob \
   --bundle checksums.txt.sigstore.json \
-  --certificate-identity-regexp "^https://github\.com/netresearch/\.github/\.github/workflows/golib-create-release\.yml@" \
+  --certificate-identity-regexp "^https://github\.com/(netresearch|lufox-digital)/\.github/\.github/workflows/golib-create-release\.yml@" \
   --certificate-oidc-issuer "https://token.actions.githubusercontent.com" \
   checksums.txt
 ```
