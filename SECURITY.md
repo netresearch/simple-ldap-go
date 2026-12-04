@@ -662,16 +662,18 @@ one file and then the checksums establishes the whole set. Finding a single
 signature next to several artifacts is the expected shape, not a gap.
 
 ```bash
-gh release download v1.14.0 --repo netresearch/simple-ldap-go
+gh release download v1.14.0 --repo lufox-digital/simple-ldap-go
 
 # Build provenance for the checksum file.
 gh attestation verify checksums.txt \
-  --owner netresearch \
-  --signer-workflow netresearch/.github/.github/workflows/golib-create-release.yml
+  --owner lufox-digital \
+  --signer-workflow lufox-digital/.github/.github/workflows/golib-create-release.yml
 
 # It vouches for the SBOMs.
 sha256sum -c checksums.txt
 ```
+
+Releases published before the organisation rename (2026-12-04) carry the old signer identity `https://github.com/netresearch/…`, so the signer filter above rejects them. Do not widen the pattern to the old name: `netresearch` is now another organisation. Verify such a release with `gh attestation verify <file> --owner netresearch --format json` and check that `.[].verificationResult.signature.certificate.sourceRepositoryOwnerIdentifier` is `151247`, the immutable ID of our organisation (path derived from the sigstore-go source, not yet tried on a real release).
 
 ### Cosign signatures
 
@@ -683,10 +685,12 @@ it have build provenance but no cosign bundle.
 ```bash
 cosign verify-blob \
   --bundle checksums.txt.sigstore.json \
-  --certificate-identity-regexp "^https://github\.com/netresearch/\.github/\.github/workflows/golib-create-release\.yml@" \
+  --certificate-identity-regexp "^https://github\.com/lufox-digital/\.github/\.github/workflows/golib-create-release\.yml@" \
   --certificate-oidc-issuer "https://token.actions.githubusercontent.com" \
   checksums.txt
 ```
+
+Releases published before the organisation rename (2026-12-04) carry the old signer identity `https://github.com/netresearch/…`, so this regex rejects them. Do not widen the pattern to the old name: `netresearch` is now another organisation. For a pre-rename bundle, verify the release instead with `gh attestation verify <file> --owner netresearch --format json` and check that `.[].verificationResult.signature.certificate.sourceRepositoryOwnerIdentifier` is `151247`, the immutable ID of our organisation (path derived from the sigstore-go source, not yet tried on a real release).
 
 The identity is the **reusable** workflow, not this repository: keyless signing
 inside a called workflow carries that workflow's `job_workflow_ref`. Verifying
