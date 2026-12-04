@@ -1,21 +1,21 @@
 # Simple LDAP Go
 
-[![Template Drift](https://github.com/netresearch/simple-ldap-go/actions/workflows/check-template-drift.yml/badge.svg)](https://github.com/netresearch/simple-ldap-go/actions/workflows/check-template-drift.yml)
-[![managed by netresearch/.github templates](https://img.shields.io/badge/template-netresearch%2F.github-2F99A4?logo=github)](https://github.com/netresearch/.github/tree/main/templates/go-app)
+[![Template Drift](https://github.com/lufox-digital/simple-ldap-go/actions/workflows/check-template-drift.yml/badge.svg)](https://github.com/lufox-digital/simple-ldap-go/actions/workflows/check-template-drift.yml)
+[![managed by lufox-digital/.github templates](https://img.shields.io/badge/template-lufox--digital%2F.github-2F99A4?logo=github)](https://github.com/lufox-digital/.github/tree/main/templates/go-app)
 
 [![Go Reference](https://pkg.go.dev/badge/github.com/netresearch/simple-ldap-go.svg)](https://pkg.go.dev/github.com/netresearch/simple-ldap-go)
-[![CI Status](https://github.com/netresearch/simple-ldap-go/actions/workflows/ci.yml/badge.svg)](https://github.com/netresearch/simple-ldap-go/actions/workflows/ci.yml)
+[![CI Status](https://github.com/lufox-digital/simple-ldap-go/actions/workflows/ci.yml/badge.svg)](https://github.com/lufox-digital/simple-ldap-go/actions/workflows/ci.yml)
 [![codecov](https://codecov.io/gh/netresearch/simple-ldap-go/graph/badge.svg)](https://codecov.io/gh/netresearch/simple-ldap-go)
-[![Go Version](https://img.shields.io/github/go-mod/go-version/netresearch/simple-ldap-go)](https://go.dev/dl/)
+[![Go Version](https://img.shields.io/github/go-mod/go-version/lufox-digital/simple-ldap-go)](https://go.dev/dl/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Latest Release](https://img.shields.io/github/v/release/netresearch/simple-ldap-go)](https://github.com/netresearch/simple-ldap-go/releases)
+[![Latest Release](https://img.shields.io/github/v/release/lufox-digital/simple-ldap-go)](https://github.com/lufox-digital/simple-ldap-go/releases)
 [![Renovate enabled](https://img.shields.io/badge/renovate-enabled-brightgreen.svg)](https://renovatebot.com/)
-[![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](https://github.com/netresearch/simple-ldap-go/graphs/commit-activity)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/netresearch/simple-ldap-go/pulls)
+[![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](https://github.com/lufox-digital/simple-ldap-go/graphs/commit-activity)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/lufox-digital/simple-ldap-go/pulls)
 
 A simple Go library providing an easy-to-use wrapper around [go-ldap/ldap/v3](https://github.com/go-ldap/ldap) for common LDAP and Active Directory operations.
 
-This package was extracted from [netresearch/raybeam](https://github.com/netresearch/raybeam) to provide a standalone, reusable LDAP client library.
+This package was extracted from [lufox-digital/raybeam](https://github.com/lufox-digital/raybeam) to provide a standalone, reusable LDAP client library.
 
 ## Why Use Simple LDAP Go?
 
@@ -362,4 +362,4 @@ Contributions are welcome! Please:
 ## Related Projects
 
 - [go-ldap/ldap](https://github.com/go-ldap/ldap) - The underlying LDAP library
-- [netresearch/raybeam](https://github.com/netresearch/raybeam) - Original project this was extracted from
+- [lufox-digital/raybeam](https://github.com/lufox-digital/raybeam) - Original project this was extracted from

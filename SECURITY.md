@@ -694,7 +694,7 @@ Releases published before the organisation rename (2026-12-04) carry the old sig
 
 The identity is the **reusable** workflow, not this repository: keyless signing
 inside a called workflow carries that workflow's `job_workflow_ref`. Verifying
-against `netresearch/simple-ldap-go` will not match.
+against `lufox-digital/simple-ldap-go` will not match.
 
 ## Conclusion
 
