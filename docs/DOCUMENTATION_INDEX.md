@@ -673,7 +673,7 @@ err := client.AddUserToGroupContext(ctx, userDN, groupDN)
 
 ## 📞 Support & Contributing
 
-- **Issues**: [GitHub Issues](https://github.com/netresearch/simple-ldap-go/issues)
+- **Issues**: [GitHub Issues](https://github.com/lufox-digital/simple-ldap-go/issues)
 - **Documentation**: [pkg.go.dev](https://pkg.go.dev/github.com/netresearch/simple-ldap-go)
 - **Examples**: [examples/](../examples/)
 - **Tests**: Run `go test ./...`

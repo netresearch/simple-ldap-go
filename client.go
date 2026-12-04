@@ -45,7 +45,7 @@ type Config struct {
 	// Port 636 connects on 389.
 	//
 	// Deprecated: put the port in Server. This field will be removed; see
-	// https://github.com/netresearch/simple-ldap-go/issues/251.
+	// https://github.com/lufox-digital/simple-ldap-go/issues/251.
 	Port int
 
 	BaseDN            string

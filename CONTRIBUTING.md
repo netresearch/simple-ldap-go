@@ -341,7 +341,7 @@ func TestClient_Integration(t *testing.T) {
 ### Getting Help
 
 - **Documentation**: Check [README.md](README.md) and [docs/](docs/) directory
-- **Issues**: Search [existing issues](https://github.com/netresearch/simple-ldap-go/issues)
+- **Issues**: Search [existing issues](https://github.com/lufox-digital/simple-ldap-go/issues)
 - **Examples**: See [examples/](examples/) directory
 
 ### Reporting Bugs
