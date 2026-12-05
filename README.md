@@ -1,7 +1,7 @@
 # Simple LDAP Go
 
 [![Template Drift](https://github.com/lufox-digital/simple-ldap-go/actions/workflows/check-template-drift.yml/badge.svg)](https://github.com/lufox-digital/simple-ldap-go/actions/workflows/check-template-drift.yml)
-[![managed by lufox-digital/.github templates](https://img.shields.io/badge/template-lufox--digital%2F.github-2F99A4?logo=github)](https://github.com/lufox-digital/.github/tree/main/templates/go-app)
+[![managed by lufox-digital/.github templates](https://img.shields.io/badge/template-lufox--digital%2F.github-2563EB?logo=github)](https://github.com/lufox-digital/.github/tree/main/templates/go-app)
 
 [![Go Reference](https://pkg.go.dev/badge/github.com/netresearch/simple-ldap-go.svg)](https://pkg.go.dev/github.com/netresearch/simple-ldap-go)
 [![CI Status](https://github.com/lufox-digital/simple-ldap-go/actions/workflows/ci.yml/badge.svg)](https://github.com/lufox-digital/simple-ldap-go/actions/workflows/ci.yml)
